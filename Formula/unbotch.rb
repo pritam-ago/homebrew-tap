@@ -2,28 +2,28 @@
 class Unbotch < Formula
   desc "Runs your project; when it fails, finds why, checks your machine, fixes the setup"
   homepage "https://pritam-ago.github.io/unbotch/"
-  version "0.9.0"
+  version "0.10.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pritam-ago/unbotch/releases/download/v0.9.0/unbotch-v0.9.0-darwin-arm64.tar.gz"
-      sha256 "0192ccf4c945ee6b82fc88f231fd167b434aa7a831d455bc131ff956caf669fe"
+      url "https://github.com/pritam-ago/unbotch/releases/download/v0.10.0/unbotch-v0.10.0-darwin-arm64.tar.gz"
+      sha256 "b7abe67f26276058b97dc14c1c251b3ca8ed0f04c2715a268a65283f7167f536"
     end
     on_intel do
-      url "https://github.com/pritam-ago/unbotch/releases/download/v0.9.0/unbotch-v0.9.0-darwin-amd64.tar.gz"
-      sha256 "f8a8d6c08c6fb61c732f43bb829dfe3021ace34daad3c0ae6327446a458fc2fd"
+      url "https://github.com/pritam-ago/unbotch/releases/download/v0.10.0/unbotch-v0.10.0-darwin-amd64.tar.gz"
+      sha256 "19647c017c5aba4ab1fe6c0fdca9b1e55df669035dfc983277dea00f375e1f0a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pritam-ago/unbotch/releases/download/v0.9.0/unbotch-v0.9.0-linux-arm64.tar.gz"
-      sha256 "ebc87617695a57daac6c0873825a4ef434ef2edfe6354b13b3bb40ace3b94e76"
+      url "https://github.com/pritam-ago/unbotch/releases/download/v0.10.0/unbotch-v0.10.0-linux-arm64.tar.gz"
+      sha256 "2a60ff31d657984d8511f0cb4dab4165d14cdbfff6836f01e98e940fda51b3ac"
     end
     on_intel do
-      url "https://github.com/pritam-ago/unbotch/releases/download/v0.9.0/unbotch-v0.9.0-linux-amd64.tar.gz"
-      sha256 "96cdcbd74cfc15805558c8c3bdf269288d40a992afbe10396bc6533258d07288"
+      url "https://github.com/pritam-ago/unbotch/releases/download/v0.10.0/unbotch-v0.10.0-linux-amd64.tar.gz"
+      sha256 "e432b8daedb74ab23c6be74ccb984b28c3656715e1bc3442e4fa6d42a2a05853"
     end
   end
 
