@@ -1,29 +1,29 @@
 # Written by unbotch's release workflow (ci/homebrew-formula.sh). Edits here are overwritten.
 class Unbotch < Formula
   desc "Runs your project; when it fails, finds why, checks your machine, fixes the setup"
-  homepage "https://pritam-ago.github.io/unbotch/"
-  version "0.11.0"
+  homepage "https://unbotch.dev/"
+  version "0.11.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pritam-ago/unbotch/releases/download/v0.11.0/unbotch-v0.11.0-darwin-arm64.tar.gz"
-      sha256 "709f61b177f7482c2a1cabe4a8b585d258d453d3f2ad612acfb03eacf8f4d7ab"
+      url "https://github.com/pritam-ago/unbotch/releases/download/v0.11.1/unbotch-v0.11.1-darwin-arm64.tar.gz"
+      sha256 "a0299b763560cddd8acfaee5bb3fd1ad04d048a2fe6ac410dd00b03b86f183e4"
     end
     on_intel do
-      url "https://github.com/pritam-ago/unbotch/releases/download/v0.11.0/unbotch-v0.11.0-darwin-amd64.tar.gz"
-      sha256 "0224a7751e20cf8c0ee36f5779804cd7855cd312d349442288ec8139ba492693"
+      url "https://github.com/pritam-ago/unbotch/releases/download/v0.11.1/unbotch-v0.11.1-darwin-amd64.tar.gz"
+      sha256 "271e754a8be8a2c7cb3b681678e11ddbce043d30194f810e2de38fa76454238a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pritam-ago/unbotch/releases/download/v0.11.0/unbotch-v0.11.0-linux-arm64.tar.gz"
-      sha256 "3bacc243c3d59eb26c4a02eb113f26fb3da9a9a98dc31a9ac01540618208320f"
+      url "https://github.com/pritam-ago/unbotch/releases/download/v0.11.1/unbotch-v0.11.1-linux-arm64.tar.gz"
+      sha256 "a5dd7672eacb91b52d302d52e6918a23da82bd4c183f4fd0868c6a7818254869"
     end
     on_intel do
-      url "https://github.com/pritam-ago/unbotch/releases/download/v0.11.0/unbotch-v0.11.0-linux-amd64.tar.gz"
-      sha256 "4b5003aab39e8e9b4bf1427f46038230ff3b20e6363b34b2ad7dfef506118204"
+      url "https://github.com/pritam-ago/unbotch/releases/download/v0.11.1/unbotch-v0.11.1-linux-amd64.tar.gz"
+      sha256 "12d5f764cc2bbd681f295e7751064b9d43b9ba2034cb86d23ba8009f55c71359"
     end
   end
 
